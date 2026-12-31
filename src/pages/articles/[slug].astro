@@ -3,8 +3,9 @@ import { existsSync } from 'node:fs';
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
+import ArticleToc from '../../components/ArticleToc.astro';
 import { SITE, T } from '../../site';
-import { getArticles, readingMinutes, excerpt } from '../../lib/articles';
+import { getArticles, readingMinutes, excerpt, tocItems } from '../../lib/articles';
 
 export async function getStaticPaths() {
   const articles = await getCollection('ar');
@@ -15,7 +16,8 @@ export async function getStaticPaths() {
 }
 
 const { article } = Astro.props;
-const { Content } = await render(article);
+const { Content, headings } = await render(article);
+const toc = tocItems(headings);
 const slug = article.id.replace(/\.md$/, '');
 const ogImage = existsSync(`public/images/covers/${slug}-ar.png`) ? `/images/covers/${slug}-ar.png` : '/og-default.png';
 const en = (await getCollection('en')).find((e) => e.id === article.id);
@@ -67,7 +69,7 @@ const breadcrumbSchema = {
   ogImage={ogImage}
   schema={[articleSchema, breadcrumbSchema]}
 >
-  <article class="wrap" data-pagefind-body>
+  <article class:list={['wrap', 'article-page', { 'has-toc': toc.length > 0 }]} data-pagefind-body>
     <nav class="breadcrumb" aria-label="مسار التنقل">
       <a href="/">الرئيسية</a>
       <span class="bc-sep" aria-hidden="true">/</span>
@@ -81,21 +83,26 @@ const breadcrumbSchema = {
       </div>
     </header>
 
-    <div class="prose measure">
-      <Content />
-    </div>
+    <div class="article-body">
+      {toc.length > 0 && <ArticleToc lang="ar" items={toc} />}
+      <div class="article-main">
+        <div class="prose">
+          <Content />
+        </div>
 
-    <footer class="article-foot measure">
-      {article.data.linkedin && (
-        <a class="article-orig" href={article.data.linkedin} target="_blank" rel="noopener">{T.ar.onLinkedIn} ↗</a>
-      )}
-      <div class="article-share">
-        <span class="share-label">شارك المقال:</span>
-        <a href={`https://www.linkedin.com/sharing/share-offsite/?url=${shareUrl}`} target="_blank" rel="noopener">لينكدإن</a>
-        <a href={`https://x.com/intent/tweet?url=${shareUrl}&text=${shareText}`} target="_blank" rel="noopener">إكس</a>
-        <a href={`https://wa.me/?text=${shareText}%20${shareUrl}`} target="_blank" rel="noopener">واتساب</a>
+        <footer class="article-foot">
+          {article.data.linkedin && (
+            <a class="article-orig" href={article.data.linkedin} target="_blank" rel="noopener">{T.ar.onLinkedIn} ↗</a>
+          )}
+          <div class="article-share">
+            <span class="share-label">شارك المقال:</span>
+            <a href={`https://www.linkedin.com/sharing/share-offsite/?url=${shareUrl}`} target="_blank" rel="noopener">لينكدإن</a>
+            <a href={`https://x.com/intent/tweet?url=${shareUrl}&text=${shareText}`} target="_blank" rel="noopener">إكس</a>
+            <a href={`https://wa.me/?text=${shareText}%20${shareUrl}`} target="_blank" rel="noopener">واتساب</a>
+          </div>
+        </footer>
       </div>
-    </footer>
+    </div>
   </article>
 
   {related.length > 0 && (

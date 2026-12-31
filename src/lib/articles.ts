@@ -1,3 +1,4 @@
+import type { MarkdownHeading } from 'astro';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import type { Lang } from '../site';
 
@@ -35,4 +36,13 @@ export function sortArticles<T extends Article>(items: T[]): T[] {
 export async function getArticles(lang: Lang) {
   const items = await getCollection(lang);
   return sortArticles(items);
+}
+
+/** sections for the side contents: the first heading level that has at least two entries */
+export function tocItems(headings: MarkdownHeading[]): MarkdownHeading[] {
+  for (const depth of [2, 3]) {
+    const items = headings.filter((h) => h.depth === depth);
+    if (items.length >= 2) return items;
+  }
+  return [];
 }

@@ -69,4 +69,4 @@ I do not intend to recount every detail and every invention in this field. My ai
 
 And to God belongs the guidance of the way.
 
-## I would be glad if you visited my other articles here
+I would be glad if you visited my other articles here

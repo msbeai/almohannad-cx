@@ -1,0 +1,148 @@
+---
+import type { MarkdownHeading } from 'astro';
+import type { Lang } from '../site';
+
+interface Props {
+  lang: Lang;
+  items: MarkdownHeading[];
+}
+
+const { lang, items } = Astro.props;
+const ui = lang === 'ar' ? { toc: 'المحتويات', close: 'أغلق' } : { toc: 'Contents', close: 'Close' };
+---
+
+<div class="toc-bar" data-pagefind-ignore>
+  <button class="toc-bar-btn" type="button" aria-haspopup="dialog" aria-expanded="false">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M21 6H3M21 12H3M21 18H3"></path></svg>
+    <span class="toc-bar-label"><span class="toc-bar-text">{ui.toc}</span></span>
+    <svg class="toc-bar-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8l8 9 8-9"></path></svg>
+  </button>
+</div>
+<noscript><style is:inline>.toc-bar { display: none !important; }</style></noscript>
+
+<nav class="toc" aria-label={ui.toc} data-pagefind-ignore>
+  <p class="toc-title">{ui.toc}</p>
+  <div class="toc-list">
+    {items.map((h) => <a class="toc-link" href={`#${h.slug}`}>{h.text}</a>)}
+  </div>
+</nav>
+
+<dialog class="toc-sheet" aria-label={ui.toc} data-pagefind-ignore>
+  <div class="toc-sheet-panel">
+    <div class="toc-sheet-head">
+      <p>{ui.toc}</p>
+      <button class="toc-sheet-close" type="button" aria-label={ui.close}>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+      </button>
+    </div>
+    <div class="toc-sheet-list">
+      {items.map((h) => <a class="toc-link" href={`#${h.slug}`}>{h.text}</a>)}
+    </div>
+  </div>
+</dialog>
+
+<script>
+  const nav = document.querySelector<HTMLElement>('.toc')!;
+  const list = nav.querySelector<HTMLElement>('.toc-list')!;
+  const navLinks = [...list.querySelectorAll<HTMLAnchorElement>('.toc-link')];
+  const bar = document.querySelector<HTMLElement>('.toc-bar')!;
+  const barBtn = bar.querySelector<HTMLButtonElement>('.toc-bar-btn')!;
+  const barLabel = bar.querySelector<HTMLElement>('.toc-bar-label')!;
+  const sheet = document.querySelector<HTMLDialogElement>('.toc-sheet')!;
+  const sheetList = sheet.querySelector<HTMLElement>('.toc-sheet-list')!;
+  const sheetLinks = [...sheetList.querySelectorAll<HTMLAnchorElement>('.toc-link')];
+  const headings = navLinks.map((a) => document.getElementById(decodeURIComponent(a.hash.slice(1)))!);
+  const tocName = barLabel.textContent!.trim();
+
+  let active = -1;
+
+  function spy() {
+    const line = bar.offsetHeight + 96;
+    let idx = -1;
+    for (let i = 0; i < headings.length; i++) {
+      if (headings[i].getBoundingClientRect().top <= line) idx = i;
+      else break;
+    }
+    if (idx === active) return;
+    const forward = idx > active;
+    active = idx;
+    for (const links of [navLinks, sheetLinks]) {
+      links.forEach((l, i) => (i === idx ? l.setAttribute('aria-current', 'true') : l.removeAttribute('aria-current')));
+    }
+    const link = navLinks[idx];
+    if (link && list.scrollHeight > list.clientHeight) {
+      list.scrollTo({ top: link.offsetTop - list.clientHeight / 2 + link.offsetHeight / 2, behavior: 'smooth' });
+    }
+    setBarText(link ? link.textContent! : tocName, forward);
+  }
+
+  // the new title slides in from the reading direction: from below going down, from above going back
+  function setBarText(text: string, forward: boolean) {
+    const old = barLabel.querySelector<HTMLElement>('.toc-bar-text:not([data-leaving])');
+    if (!old || old.textContent === text) return;
+    const next = document.createElement('span');
+    next.className = 'toc-bar-text';
+    next.textContent = text;
+    next.dataset.state = forward ? 'below' : 'above';
+    barLabel.append(next);
+    old.dataset.leaving = '';
+    void next.offsetHeight;
+    delete next.dataset.state;
+    old.dataset.state = forward ? 'above' : 'below';
+    setTimeout(() => old.remove(), 450);
+  }
+
+  let ticking = false;
+  addEventListener(
+    'scroll',
+    () => {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(() => {
+        ticking = false;
+        spy();
+      });
+    },
+    { passive: true }
+  );
+  addEventListener('resize', spy);
+  spy();
+
+  const root = document.documentElement;
+  let closing = 0;
+  function openSheet() {
+    clearTimeout(closing);
+    if (!sheet.open) sheet.showModal();
+    root.style.overflow = 'hidden';
+    barBtn.setAttribute('aria-expanded', 'true');
+    void sheet.offsetHeight;
+    sheet.setAttribute('data-open', '');
+    const cur = sheetLinks[active];
+    if (cur) sheetList.scrollTop = cur.offsetTop - sheetList.clientHeight / 2;
+  }
+  function closeSheet() {
+    sheet.removeAttribute('data-open');
+    root.style.overflow = '';
+    barBtn.setAttribute('aria-expanded', 'false');
+    clearTimeout(closing);
+    closing = window.setTimeout(() => sheet.close(), 300);
+  }
+  barBtn.addEventListener('click', openSheet);
+  sheet.addEventListener('cancel', (e) => {
+    e.preventDefault();
+    closeSheet();
+  });
+  sheet.addEventListener('click', (e) => {
+    const target = e.target as HTMLElement;
+    const link = target.closest<HTMLAnchorElement>('.toc-link');
+    if (link) {
+      e.preventDefault();
+      closeSheet();
+      headings[sheetLinks.indexOf(link)].scrollIntoView();
+      history.replaceState(null, '', link.hash);
+    } else if (target === sheet || target.closest('.toc-sheet-close')) {
+      closeSheet();
+    }
+  });
+  matchMedia('(min-width: 1024px)').addEventListener('change', () => sheet.open && closeSheet());
+</script>

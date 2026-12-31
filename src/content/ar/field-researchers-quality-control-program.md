@@ -32,7 +32,7 @@ An Arabic translation of Interviewer Quality Control Scheme by IQCS, for English
 
 يمكنكم الوصول إلى الوثيقة وهي تتضمن محتوى باللغة العربية (الترجمة) واللغة الانجليزية (النص الأصلي بحسب آخر إصدار صدر من هذه الجمعية حتى تاريخ نشر الترجمة) من خلال الضغط على الرابط هنا
 
-## To reach the Arabic translation of Interviewer Quality Control Scheme, please click here
+To reach the Arabic translation of Interviewer Quality Control Scheme, please click here
 
 ## في الختام
 

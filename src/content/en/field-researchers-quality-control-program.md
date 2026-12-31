@@ -32,7 +32,7 @@ This document can also be of use to government bodies whose work involves conduc
 
 You can access the document — which includes content in Arabic (the translation) and English (the original text according to the latest edition issued by this association up to the date of publishing the translation) — by clicking on the link here.
 
-## To reach the Arabic translation of Interviewer Quality Control Scheme, please click here
+To reach the Arabic translation of Interviewer Quality Control Scheme, please click here
 
 ## In Closing
 

@@ -12,17 +12,17 @@ date: 2025-05-21
 
 هذا المقال موجه للشركات التي أسست مؤخرا قسم خاص لتجربة العميل، أو تنوي تأسيسيه قريبا…
 
-نشأة المجال
+## نشأة المجال
 
 لا يوجد تاريخ محدد ومتوافق عليه لنشأة المجال إلا أن الأطروحات حوله بدأت بالانتشار في بداية التسعينيات وأصبحت في أوجها في القرن الحادي والعشرين تزامنا مع تغيير دينماكية الاستهلاك وبسبب تكرار ذكر (تجربة العميل) من قبل مؤسسي وقادة أكبر الشركات على أنها سر من أسرار النجاح.
 
 اقرأ أيضًا:- [إدارة](https://cxarabia.com/?p=1818)[](https://cxarabia.com/?p=1818)[المحتوى](https://cxarabia.com/?p=1818)[](https://cxarabia.com/?p=1818)[والتناغم](https://cxarabia.com/?p=1818)[](https://cxarabia.com/?p=1818)[واثره](https://cxarabia.com/?p=1818)[](https://cxarabia.com/?p=1818)[على](https://cxarabia.com/?p=1818)[](https://cxarabia.com/?p=1818)[تجربة](https://cxarabia.com/?p=1818)[](https://cxarabia.com/?p=1818)[العميل](https://cxarabia.com/?p=1818)
 
-تشعبات المجال
+## تشعبات المجال
 
 تشعب عن المجال اختصاصات دقيقة فرعية وهذا طبيعي بسبب تعدد التجارب التي يخوضها الإنسان وبسبب اختلاف طبيعة التفاعل من صناعة لأخرى، من هذه التخصصات الفرعية: (تجربة المواطن، تجربة المريض، تجربة المشاهد، تجربة السائح/الزائر، تجربة المستخدم، تجربة الطالب …. وهلمجرا) وأصبح لكل تخصص دقيق أطروحات علمية تخصه وإن كانت جميعها تستقي من نفس المبادئ العامة للتخصص الأم.
 
-اعتمادية المجال على العلوم الأخرى
+## اعتمادية المجال على العلوم الأخرى
 
 تجربة العميل
 
@@ -32,11 +32,11 @@ date: 2025-05-21
 
 اقرأ أيضًا:- [سلوك](https://cxarabia.com/?p=2006)[](https://cxarabia.com/?p=2006)[العملاء](https://cxarabia.com/?p=2006)[](https://cxarabia.com/?p=2006)[واتجاهات](https://cxarabia.com/?p=2006)[](https://cxarabia.com/?p=2006)[مستقبل](https://cxarabia.com/?p=2006)[](https://cxarabia.com/?p=2006)[تجربة](https://cxarabia.com/?p=2006)[](https://cxarabia.com/?p=2006)[العملاء](https://cxarabia.com/?p=2006)[](https://cxarabia.com/?p=2006)[الرقمية](https://cxarabia.com/?p=2006)[](https://cxarabia.com/?p=2006)[في](https://cxarabia.com/?p=2006)[](https://cxarabia.com/?p=2006)[الأعوام](https://cxarabia.com/?p=2006)[](https://cxarabia.com/?p=2006)[القادمة](https://cxarabia.com/?p=2006)
 
-لماذا لا تنجح الشركات بتقديم تجارب استثنائية؟
+## لماذا لا تنجح الشركات بتقديم تجارب استثنائية؟
 
 بعد التمهيد الطويل (المتعمد) أبدأ بسرد بعض أسباب عدم النجاح في تقديم تجارب استثنائية على ضوء تجربتي الشخصية فإن أصبت فمن الله وإن أخطأت فمن نفسي، وترتيبها لا معنى له وإنما كانت أسباب خطرت على بالي عندما طرحت السؤال، فهي ليست أيضا على سبيل الحصر:
 
-1- الخلل بالنية (الغاية)
+### 1- الخلل بالنية (الغاية)
 
 “الرغبة في بناء شيءٍ ما لتحقيق نجاح شخصي هي تجربة جيّدة لكنّها محدودة التأثير بطبيعة النيّة وآنيّتها.. بينما الرغبة في إحداث تأثير إنسانيّ إيجابي يعني تردد هذا الصدى لوقتٍ طويل يتعدى وقتك الشخصي” [[1](https://twitter.com/SahLawiA/status/1451216807092789256)].. النوايا تصنع المعنى في التجربة.
 
@@ -44,7 +44,7 @@ date: 2025-05-21
 
 اقرأ أيضًا:- [](https://cxarabia.com/?p=2000)[7](https://cxarabia.com/?p=2000)[مقاييس](https://cxarabia.com/?p=2000)[](https://cxarabia.com/?p=2000)[رضا](https://cxarabia.com/?p=2000)[](https://cxarabia.com/?p=2000)[العملاء](https://cxarabia.com/?p=2000)[](https://cxarabia.com/?p=2000)[يجب](https://cxarabia.com/?p=2000)[](https://cxarabia.com/?p=2000)[أن](https://cxarabia.com/?p=2000)[](https://cxarabia.com/?p=2000)[تعرفها](https://cxarabia.com/?p=2000)
 
-2- الشركة غير جادة في إحداث تغيير حقيقي وملموس
+### 2- الشركة غير جادة في إحداث تغيير حقيقي وملموس
 
 ![](/images/articles/image3.png)
 
@@ -52,17 +52,17 @@ date: 2025-05-21
 
 العديد من الشركات ركبت الموجة (Trend) أو موضة هبّت بها الشركات وتسابقت لتقليدها دون وعي ومعرفة بما هي مُقدمة عليه، مسألة افتتاح قسم لإدارة تجربة العميل فقط لأنها رائجة هذه الأيام لن يغير شيئا في مستوى الخدمة وكما قال آينشتاين، “الجنون أن تقوم بفعل الشيء بالطريقة نفسها وتتوقع نتائج مختلفة” … لن يتغير شيء إن كان افتتاح هذه الإدارة فقط من أجل افتتاحها وليس من أجل إجراء تغييرات حقيقة وإحداث تحول جذري في مستوى الخدمة.
 
-3- الشركة لا تعي بأن مسؤولية تجربة العميل تقع على عاتق الجميع
+### 3- الشركة لا تعي بأن مسؤولية تجربة العميل تقع على عاتق الجميع
 
 افتتاح قسم أو إدارة يحمل هذا العنوان (تجربة العميل) لن يؤدي لأي تغيير ملموس على المدى القريب، فهي ليست مسؤولية يتم إسنادها إلى إدارة أو مسؤول تنفيذي واحد،  تجربة العميل هي مسؤولية الشركة بأكملها من أعلى الهرم (وتحديدا الرئيس التنفيذي) وحتى أسفل الهرم.
 
 اقرأ أيضًا:- [عشرة](https://cxarabia.com/?p=1985)[](https://cxarabia.com/?p=1985)[اتجاهات](https://cxarabia.com/?p=1985)[](https://cxarabia.com/?p=1985)[تقنية](https://cxarabia.com/?p=1985)[](https://cxarabia.com/?p=1985)[رئيسية](https://cxarabia.com/?p=1985)[](https://cxarabia.com/?p=1985)[تقود](https://cxarabia.com/?p=1985)[](https://cxarabia.com/?p=1985)[التحول](https://cxarabia.com/?p=1985)[](https://cxarabia.com/?p=1985)[في](https://cxarabia.com/?p=1985)[](https://cxarabia.com/?p=1985)[سلوك](https://cxarabia.com/?p=1985)[](https://cxarabia.com/?p=1985)[المستهلك](https://cxarabia.com/?p=1985)[](https://cxarabia.com/?p=1985)[والأسواق](https://cxarabia.com/?p=1985)[](https://cxarabia.com/?p=1985)[بحسب](https://cxarabia.com/?p=1985)[](https://cxarabia.com/?p=1985)[IDC](https://cxarabia.com/?p=1985)
 
-4- الشركة جادة في التغيير لكنها اختارت الأشخاص الخطأ
+### 4- الشركة جادة في التغيير لكنها اختارت الأشخاص الخطأ
 
 هنالك جدارات ومهارات شخصية لا يمكنك التهاون بأهيمتها والتغافل عن ضرورة توفرها لدى الأشخاص الذين سيعملون في هذه الإدارة. في مقال آخر بعنوان: [لو](/articles/if-customer-experience-were-a-girl-id-marry-her)[](/articles/if-customer-experience-were-a-girl-id-marry-her)[كانت](/articles/if-customer-experience-were-a-girl-id-marry-her)[](/articles/if-customer-experience-were-a-girl-id-marry-her)[تجربة](/articles/if-customer-experience-were-a-girl-id-marry-her)[](/articles/if-customer-experience-were-a-girl-id-marry-her)[العميل](/articles/if-customer-experience-were-a-girl-id-marry-her)[](/articles/if-customer-experience-were-a-girl-id-marry-her)[فتاة](/articles/if-customer-experience-were-a-girl-id-marry-her)[](/articles/if-customer-experience-were-a-girl-id-marry-her)[لتزوجتها](/articles/if-customer-experience-were-a-girl-id-marry-her) أسهبت وفصلت في الجدارات والسمات الشخصية.
 
-5- الشركة أحضرت قامة في المجال لكنه لم يفلح بإحداث تغيير
+### 5- الشركة أحضرت قامة في المجال لكنه لم يفلح بإحداث تغيير
 
 اعتمادية مجال تجربة العميل على العديد من التخصصات تعني باختصار بأنه لا تجد شخص على وجه المعمورة يحيط يجميع أبعاد المجال وتفرعاته لا بالجانب النظري ولا بالعملي: فهل يمكن أن تجد شخصا ما عمل لسنتين في إدارة المشاريع وسنتين في الأبحاث التسويقية وسنتين في استراتيجية الشركة وسنتين في إدارة التغيير (الثقافة) وسنتين في مركز خدمة العملاء ومعالجة الشكاوى وسنتين في إدارة الحوكمة وسنتين في تقنية المعلومات وسنتين وسنتين …. وقرأ ما لا يقل عن 10 كتب تأسيسية في المجال؟ … يستحيل ذلك.
 
@@ -74,7 +74,7 @@ date: 2025-05-21
 
 اقرأ أيضًا:- [خمس](https://cxarabia.com/?p=1981)[](https://cxarabia.com/?p=1981)[طرق](https://cxarabia.com/?p=1981)[](https://cxarabia.com/?p=1981)[من](https://cxarabia.com/?p=1981)[](https://cxarabia.com/?p=1981)[أجل](https://cxarabia.com/?p=1981)[](https://cxarabia.com/?p=1981)[التعاطف](https://cxarabia.com/?p=1981)[](https://cxarabia.com/?p=1981)[مع](https://cxarabia.com/?p=1981)[](https://cxarabia.com/?p=1981)[العملاء](https://cxarabia.com/?p=1981)
 
-6- الشركة اختارت الأشخاص المناسبين لكن الهرمية كانت مُكَّبلة
+### 6- الشركة اختارت الأشخاص المناسبين لكن الهرمية كانت مُكَّبلة
 
 ![](/images/articles/image3.png)
 
@@ -88,7 +88,7 @@ date: 2025-05-21
 
 اقرأ أيضًا:- [الفوز](https://cxarabia.com/?p=1905)[](https://cxarabia.com/?p=1905)[عن](https://cxarabia.com/?p=1905)[](https://cxarabia.com/?p=1905)[قصد](https://cxarabia.com/?p=1905)[: 4](https://cxarabia.com/?p=1905)[دروس](https://cxarabia.com/?p=1905)[](https://cxarabia.com/?p=1905)[من](https://cxarabia.com/?p=1905)[](https://cxarabia.com/?p=1905)[خبير](https://cxarabia.com/?p=1905)[](https://cxarabia.com/?p=1905)[ولاء](https://cxarabia.com/?p=1905)[](https://cxarabia.com/?p=1905)[العملاء](https://cxarabia.com/?p=1905)[](https://cxarabia.com/?p=1905)[Fred](https://cxarabia.com/?p=1905)[](https://cxarabia.com/?p=1905)[Reichheld](https://cxarabia.com/?p=1905)
 
-7- الشركة تعتمد بشكل كبير على مستشارين خارجيين
+### 7- الشركة تعتمد بشكل كبير على مستشارين خارجيين
 
 تماما كالتجربة اليابانية في الإدارة، عندما تم تطبيقها بحذافيرها في دول أخرى لم تنجح وذلك لاعتبارات ثقافية، وهذا ما سيحدث تمام عندما تعتمد على أفضل الممارسات التي يقدمها لك المستشارون والتي غالبا ما يقتبسون منها وهي التي قد حدثت في دولة أخرى (ثقافة مختلفة وسياق مختلفة كليا) …
 

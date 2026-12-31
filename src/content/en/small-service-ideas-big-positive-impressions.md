@@ -8,7 +8,7 @@ linkedin: ""
 date: 2016-02-16
 ---
 
-Foreword
+## Foreword
 
 If you run retail outlets or showrooms to display your products, or you're responsible for a government entity that serves the public, this article is bound to interest you. These are small things that won't cost much, yet they mean a great deal to your customers and visitors — things that, once you provide them, will make a big difference in your customers' experience. So would you like to get to know these small-but-big things? Give this article a little of your time. Jot down notes about the ideas you liked and intend to apply. Start gradually, applying one idea after another, only after confirming that the idea works and that the mechanisms you put in place to sustain it are sound. And remember: if you deliver service just like your competitors, that means a growth in your customer base is merely a possibility, not a guaranteed reality. Share your experience with us later, and suggest more ideas that fit your own culture.
 

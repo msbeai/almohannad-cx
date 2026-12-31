@@ -38,11 +38,11 @@ published in Harvard Business Review in 2010. The article delved into benchmarki
 
 This metric had two versions. Even though they stopped using the old version, there is nothing wrong with the reader being informed and knowing the old form of this metric and the new form, and the reason that drove the metric's inventors to introduce a new version of the question.
 
-The old version of the question
+### The old version of the question
 
 If you are well-versed in survey design, you will notice a problem in the scale above — specifically in the two poles of the scale. Usually the written description for point one on the scale is negative and point five is positive, but in this scale it was the reverse, which led to problems with respondents understanding the scale, as the force of habit got the better of them. The reader will say it is simple — let us reverse the descriptions of the two poles and that is that... Yes, that is correct, but that was not the only problem that pushed the metric's inventors to change it. In fact, the word "effort" also presented difficulties of understanding in some cultures when it was translated into their local language. And rather than going on at length, let me show you the improved version of this metric.
 
-The new version of the question
+### The new version of the question
 
 Of course, from the standpoint of the science of survey design, the new scale is much better than its predecessor in terms of naming the poles, as well as in being made up of seven points, which ensures a more varied distribution of answers.
 
